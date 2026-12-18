@@ -1,0 +1,46 @@
+attribut,type,interpretation,n_uniques,decision
+id,Identifiant,Numéro de ligne de l'export (aucune sémantique réseau),175341,Supprimé (identifiant)
+dur,Numérique continu,Durée totale du flux (s),74039,Conservé
+proto,Catégoriel,"Protocole de transport/réseau (tcp, udp, ...)",133,Conservé
+service,Catégoriel,"Service applicatif (http, dns, ftp, '-' = aucun)",13,Conservé
+state,Catégoriel,"État de la connexion / flags TCP résumés (FIN, INT, CON, REQ, RST)",9,Conservé
+spkts,Numérique discret,Nombre de paquets source -> destination,480,Conservé
+dpkts,Numérique discret,Nombre de paquets destination -> source,443,Conservé
+sbytes,Numérique discret,Volume d'octets source -> destination,7214,Conservé
+dbytes,Numérique discret,Volume d'octets destination -> source,6660,Conservé
+rate,Numérique continu,Débit en paquets par seconde,76991,Conservé
+sttl,Numérique discret,TTL IP source -> destination,11,Supprimé (artefact banc d'essai)
+dttl,Numérique discret,TTL IP destination -> source,6,Supprimé (artefact banc d'essai)
+sload,Numérique continu,Charge source (bits/s),80885,Conservé
+dload,Numérique continu,Charge destination (bits/s),77474,Conservé
+sloss,Numérique discret,Paquets source retransmis ou perdus,409,Conservé
+dloss,Numérique discret,Paquets destination retransmis ou perdus,370,Conservé
+sinpkt,Numérique continu,Temps moyen d'inter-arrivée des paquets source (ms),76161,Conservé
+dinpkt,Numérique continu,Temps moyen d'inter-arrivée des paquets destination (ms),74245,Conservé
+sjit,Numérique continu,Gigue (jitter) source (ms),77532,Conservé
+djit,Numérique continu,Gigue (jitter) destination (ms),76831,Conservé
+swin,Numérique discret,Fenêtre TCP annoncée par la source,13,Conservé
+stcpb,Numérique discret,Numéro de séquence TCP initial source,75265,Supprimé (artefact banc d'essai)
+dtcpb,Numérique discret,Numéro de séquence TCP initial destination,75089,Supprimé (artefact banc d'essai)
+dwin,Numérique discret,Fenêtre TCP annoncée par la destination,7,Conservé
+tcprtt,Numérique continu,RTT d'établissement TCP (synack + ackdat),43319,Conservé
+synack,Numérique continu,Délai SYN -> SYN/ACK,40142,Conservé
+ackdat,Numérique continu,Délai SYN/ACK -> ACK,37708,Conservé
+smean,Numérique continu,Taille moyenne des paquets source (octets),1357,Conservé
+dmean,Numérique continu,Taille moyenne des paquets destination (octets),1328,Conservé
+trans_depth,Numérique discret,Profondeur du pipeline de transactions HTTP,11,Conservé
+response_body_len,Numérique discret,Taille du corps des réponses HTTP,2386,Conservé
+ct_srv_src,Numérique discret,Nb connexions même service & même source (100 dernières),52,Conservé
+ct_state_ttl,Numérique discret,Code dérivé de l'état et des plages de TTL,5,Supprimé (artefact banc d'essai)
+ct_dst_ltm,Numérique discret,Nb connexions vers la même destination (100 dernières),50,Conservé
+ct_src_dport_ltm,Numérique discret,Nb connexions même source & même port destination,47,Conservé
+ct_dst_sport_ltm,Numérique discret,Nb connexions même destination & même port source,32,Conservé
+ct_dst_src_ltm,Numérique discret,Nb connexions même couple source/destination,54,Conservé
+is_ftp_login,Binaire,Session FTP authentifiée (1/0),4,Conservé
+ct_ftp_cmd,Numérique discret,Nombre de commandes FTP dans la session,4,Conservé
+ct_flw_http_mthd,Numérique discret,Nombre de méthodes HTTP (GET/POST) dans le flux,11,Conservé
+ct_src_ltm,Numérique discret,Nb connexions depuis la même source (100 dernières),50,Conservé
+ct_srv_dst,Numérique discret,Nb connexions même service & même destination,52,Conservé
+is_sm_ips_ports,Binaire,IP et ports source/destination identiques (1/0),2,Conservé
+attack_cat,Catégoriel (cible fine),Catégorie d'attaque (Normal + 9 familles),10,Exclu des X (stratification/analyse)
+label,Binaire (cible),"0 = trafic normal, 1 = attaque",2,Cible
