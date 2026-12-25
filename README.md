@@ -83,7 +83,8 @@ ids-ml-unsw-nb15/
 │   ├── figures/              # 13 figures
 │   └── results/              # CSV / JSON (métriques, IM, SHAP, dictionnaire…)
 ├── docs/Rapport_IDS_Omar_Med_Vall_C22452.pdf
-└── tests/test_pipeline.py    # tests anti-fuite
+├── tests/test_pipeline.py    # tests anti-fuite
+└── TP10/                     # TP10 : détection de spam par LSTM (indépendant)
 ```
 
 ## 🚀 Reproduire
@@ -97,6 +98,14 @@ python scripts/run_pipeline.py       # ≈ 4 min sur CPU, graine 42
 python scripts/build_report.py       # régénère le rapport PDF
 pytest -q                            # tests anti-fuite
 ```
+
+## 📬 Travaux pratiques du module
+
+| TP | Sujet | Résultat |
+|---|---|---|
+| [**TP10**](TP10/) | Détection de spam sur données tabulaires (Spambase) : LSTM PyTorch comparé à un Random Forest | F1 : LSTM 0,886, Random Forest 0,930 |
+
+Le TP10 est indépendant du projet IDS : il a son propre [README](TP10/README.md), son [notebook exécuté](TP10/tp10_spam_lstm.ipynb) et ses dépendances.
 
 ## 📚 Référence
 
